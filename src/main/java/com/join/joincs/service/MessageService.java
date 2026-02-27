@@ -21,8 +21,8 @@ public class MessageService {
     }
 
     public TicketMessage create(Long ticketId, String senderType, String message) {
-        TicketMessage msg = new TicketMessage(nextId++, ticketId, senderType, message);
-        messages.add(msg);
-        return msg;
+        TicketMessage ticketMessage = new TicketMessage(nextId++, ticketId, senderType, message);
+        messages.add(ticketMessage);
+        return ticketMessage;
     }
 }
